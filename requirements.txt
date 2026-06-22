@@ -1,0 +1,7 @@
+tensorflow>=2.13,<2.17
+opencv-python>=4.8
+Pillow>=10.0
+numpy>=1.24
+matplotlib>=3.7
+# Note: both MobileNetV2 and DenseNet121 ship inside
+# tensorflow.keras.applications -- no extra package needed for either.
